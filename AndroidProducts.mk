@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_hormoz.mk
+    $(LOCAL_DIR)/custom_hormoz.mk
